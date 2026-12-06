@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/trzsz/trzsz/releases/378613679",
-  "assets_url": "https://api.github.com/repos/trzsz/trzsz/releases/378613679/assets",
-  "upload_url": "https://uploads.github.com/repos/trzsz/trzsz/releases/378613679/assets{?name,label}",
-  "html_url": "https://github.com/trzsz/trzsz/releases/tag/v1.1.7",
-  "id": 378613679,
+  "url": "https://api.github.com/repos/trzsz/trzsz/releases/470794377",
+  "assets_url": "https://api.github.com/repos/trzsz/trzsz/releases/470794377/assets",
+  "upload_url": "https://uploads.github.com/repos/trzsz/trzsz/releases/470794377/assets{?name,label}",
+  "html_url": "https://github.com/trzsz/trzsz/releases/tag/v1.1.8",
+  "id": 470794377,
   "author": {
     "login": "lonnywong",
     "id": 20320324,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOGf7Elc4WkS-v",
-  "tag_name": "v1.1.7",
+  "node_id": "RE_kwDOGf7Elc4cD8CJ",
+  "tag_name": "v1.1.8",
   "target_commitish": "main",
-  "name": "v1.1.7",
+  "name": "v1.1.8",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-08-28T16:18:27Z",
-  "updated_at": "2026-08-28T16:22:52Z",
-  "published_at": "2026-08-28T16:22:52Z",
+  "created_at": "2026-12-06T01:09:03Z",
+  "updated_at": "2026-12-06T01:13:49Z",
+  "published_at": "2026-12-06T01:13:49Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/trzsz/trzsz/tarball/v1.1.7",
-  "zipball_url": "https://api.github.com/repos/trzsz/trzsz/zipball/v1.1.7",
-  "body": "### Bug Fixes\r\n\r\n* **iterm2:** Fix a regression introduced in 1.1.6 where `trzsz-iterm2` hangs indefinitely during file uploads and downloads. The client now correctly starts the `TrzszIO` background stdin reader thread before awaiting transfer configurations, resolving the blocked pipe issue in the iTerm2 coprocess integration.\r\n\r\n**Full Changelog**: https://github.com/trzsz/trzsz/compare/v1.1.6...v1.1.7"
+  "tarball_url": "https://api.github.com/repos/trzsz/trzsz/tarball/v1.1.8",
+  "zipball_url": "https://api.github.com/repos/trzsz/trzsz/zipball/v1.1.8",
+  "body": "## What's Changed\r\n\r\n### Security\r\n\r\n- Fixed a path traversal vulnerability when receiving files or directories from a malicious or compromised remote server via `trzsz-iterm2`. Crafted file or directory names could cause received files to be written outside the selected destination directory, potentially overwriting existing files that the current user has permission to modify. This issue only applies to file transfers from malicious or compromised servers; logging in to a trusted server is not affected. Upgrading to this version is recommended.\r\n\r\n  **Security recommendation:** We recommend leaving the default download directory unset, especially when connecting to servers that are not fully trusted. This ensures that you are prompted to choose a destination for each incoming transfer, giving you an opportunity to recognize and cancel unexpected transfers before any files are saved locally. Only configure a default download directory for trusted servers.\r\n\r\n  Thanks to [Fabio](https://github.com/fabio-artiphishell) for reporting this vulnerability, and to [Artiphishell, Inc.](https://github.com/Artiphishell) and [Praneeth Bala](https://github.com/praneeth-bala) for their research and responsible disclosure.\r\n\r\n### Bug Fixes\r\n\r\n- Fix Windows-specific framing and terminal junk stripping in tunnel mode (#80).\r\n\r\n- Prevent the iTerm2 text progress bar from wrapping onto the next line.\r\n\r\n**Full Changelog**: https://github.com/trzsz/trzsz/compare/v1.1.7...v1.1.8"
 }
