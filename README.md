@@ -45,12 +45,12 @@ Total: **3,376** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-15 | 1 | 0 | 0 | 0 | 1 | 6 |
-| 90d | 2026-09-15 | 1 | 0 | 0 | 0 | 1 | 6 |
-| last180d | 2026-06-17 | 3 | 1 | 0 | 1 | 1 | 15 |
-| 360d | 2025-12-19 | 3 | 1 | 0 | 1 | 1 | 15 |
-| last720d | 2024-12-24 | 3 | 1 | 0 | 12 | 1 | 15 |
+| 30d | 2026-11-15 | 1 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-16 | 1 | 0 | 0 | 0 | 1 | 6 |
+| 90d | 2026-09-16 | 1 | 0 | 0 | 0 | 1 | 6 |
+| last180d | 2026-06-18 | 3 | 1 | 0 | 1 | 1 | 15 |
+| 360d | 2025-12-20 | 3 | 1 | 0 | 1 | 1 | 15 |
+| last720d | 2024-12-25 | 3 | 1 | 0 | 12 | 1 | 15 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for trzsz lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:11:03Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:11:35Z._
