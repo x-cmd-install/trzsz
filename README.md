@@ -35,7 +35,7 @@ Total: **3,376** lines of code across **35** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,465 · **Forks**: 65 · **Open issues**: 69 · **Contributors**: 1
+- **Stars**: 1,466 · **Forks**: 65 · **Open issues**: 69 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **3,376** lines of code across **35** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-26 | 1 | 0 | 0 | 0 | 1 | 6 |
-| 90d | 2026-09-26 | 1 | 0 | 0 | 0 | 1 | 6 |
-| last180d | 2026-06-28 | 3 | 1 | 0 | 1 | 1 | 15 |
-| 360d | 2025-12-30 | 3 | 1 | 0 | 1 | 1 | 15 |
-| last720d | 2025-01-04 | 3 | 1 | 0 | 12 | 1 | 15 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-27 | 1 | 0 | 0 | 0 | 1 | 6 |
+| 90d | 2026-09-27 | 1 | 0 | 0 | 0 | 1 | 6 |
+| last180d | 2026-06-29 | 3 | 1 | 0 | 1 | 1 | 15 |
+| 360d | 2025-12-31 | 3 | 1 | 0 | 1 | 1 | 15 |
+| last720d | 2025-01-05 | 3 | 1 | 0 | 12 | 1 | 15 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for trzsz lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:22:25Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:50:48Z._
